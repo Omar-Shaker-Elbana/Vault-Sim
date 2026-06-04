@@ -10,7 +10,7 @@ A hardware-level secure vault access system built on **Arduino UNO R3**, simulat
 
 | Resource | Link |
 |---|---|
-| 🧪 Tinkercad Simulation | [View Circuit](INSERT_TINKERCAD_LINK) |
+| 🧪 Tinkercad Simulation | [View Circuit](https://www.tinkercad.com/things/53JaScZgng0-co-project?sharecode=MpJv8l3LplFI9FXys1HRW71HQsxGmTt1FUejbJDAEJU) |
 | 💻 Source Code | This repository |
 
 ---
@@ -92,7 +92,7 @@ The system enforces a **3-attempt lockout policy**: after three consecutive inco
 
 ## 📸 Circuit
 
-![Vault System IRL](INSERT_IRL_IMAGE_HERE)
+![Vault System IRL](Side_final.jpg)
 
 > Tinkercad simulation preview and full schematic available at the link above.
 
